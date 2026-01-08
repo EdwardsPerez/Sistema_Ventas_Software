@@ -1,0 +1,262 @@
+C:\Users\edu_s\Desktop\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\CapaPresentacion.exe.config
+C:\Users\edu_s\Desktop\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\CapaPresentacion.exe
+C:\Users\edu_s\Desktop\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\CapaPresentacion.pdb
+C:\Users\edu_s\Desktop\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\CapaEntidad.dll
+C:\Users\edu_s\Desktop\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\CapaNegocio.dll
+C:\Users\edu_s\Desktop\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\FontAwesome.Sharp.dll
+C:\Users\edu_s\Desktop\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\CapaDatos.dll
+C:\Users\edu_s\Desktop\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\CapaEntidad.pdb
+C:\Users\edu_s\Desktop\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\CapaNegocio.pdb
+C:\Users\edu_s\Desktop\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\CapaDatos.pdb
+C:\Users\edu_s\Desktop\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.csproj.AssemblyReference.cache
+C:\Users\edu_s\Desktop\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.Inicio.resources
+C:\Users\edu_s\Desktop\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.Login.resources
+C:\Users\edu_s\Desktop\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.Properties.Resources.resources
+C:\Users\edu_s\Desktop\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.csproj.GenerateResource.cache
+C:\Users\edu_s\Desktop\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.csproj.CoreCompileInputs.cache
+C:\Users\edu_s\Desktop\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPres.61CA7C38.Up2Date
+C:\Users\edu_s\Desktop\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.exe
+C:\Users\edu_s\Desktop\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.pdb
+C:\Users\edu_s\Desktop\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.frmCategoria.resources
+C:\Users\edu_s\Desktop\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.frmClientes.resources
+C:\Users\edu_s\Desktop\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.frmCompras.resources
+C:\Users\edu_s\Desktop\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.frmProducto.resources
+C:\Users\edu_s\Desktop\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.frmProveedores.resources
+C:\Users\edu_s\Desktop\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.frmReporte.resources
+C:\Users\edu_s\Desktop\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.frmUsuarios.resources
+C:\Users\edu_s\Desktop\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.frmVentas.resources
+C:\Users\edu_s\Desktop\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\ClosedXML.dll
+C:\Users\edu_s\Desktop\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\ClosedXML.Parser.dll
+C:\Users\edu_s\Desktop\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\DocumentFormat.OpenXml.dll
+C:\Users\edu_s\Desktop\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\DocumentFormat.OpenXml.Framework.dll
+C:\Users\edu_s\Desktop\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\ExcelNumberFormat.dll
+C:\Users\edu_s\Desktop\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\Microsoft.Bcl.HashCode.dll
+C:\Users\edu_s\Desktop\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\RBush.dll
+C:\Users\edu_s\Desktop\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\SixLabors.Fonts.dll
+C:\Users\edu_s\Desktop\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\System.Buffers.dll
+C:\Users\edu_s\Desktop\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\System.Memory.dll
+C:\Users\edu_s\Desktop\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\edu_s\Desktop\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\edu_s\Desktop\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\ClosedXML.pdb
+C:\Users\edu_s\Desktop\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\ClosedXML.xml
+C:\Users\edu_s\Desktop\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\ClosedXML.Parser.xml
+C:\Users\edu_s\Desktop\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\DocumentFormat.OpenXml.xml
+C:\Users\edu_s\Desktop\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\DocumentFormat.OpenXml.Framework.xml
+C:\Users\edu_s\Desktop\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\ExcelNumberFormat.xml
+C:\Users\edu_s\Desktop\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\Microsoft.Bcl.HashCode.xml
+C:\Users\edu_s\Desktop\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\RBush.xml
+C:\Users\edu_s\Desktop\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\SixLabors.Fonts.xml
+C:\Users\edu_s\Desktop\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\System.Buffers.xml
+C:\Users\edu_s\Desktop\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\System.Memory.xml
+C:\Users\edu_s\Desktop\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\edu_s\Desktop\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\CapaPresentacion.exe.config
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\CapaPresentacion.exe
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\CapaPresentacion.pdb
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\CapaEntidad.dll
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\CapaNegocio.dll
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\ClosedXML.dll
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\ClosedXML.Parser.dll
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\DocumentFormat.OpenXml.dll
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\DocumentFormat.OpenXml.Framework.dll
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\ExcelNumberFormat.dll
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\FontAwesome.Sharp.dll
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\Microsoft.Bcl.HashCode.dll
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\RBush.dll
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\SixLabors.Fonts.dll
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\System.Buffers.dll
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\System.Memory.dll
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\System.Numerics.Vectors.dll
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\CapaDatos.dll
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\CapaEntidad.pdb
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\CapaNegocio.pdb
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\ClosedXML.pdb
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\ClosedXML.xml
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\ClosedXML.Parser.xml
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\DocumentFormat.OpenXml.xml
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\DocumentFormat.OpenXml.Framework.xml
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\ExcelNumberFormat.xml
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\Microsoft.Bcl.HashCode.xml
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\RBush.xml
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\SixLabors.Fonts.xml
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\System.Buffers.xml
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\System.Memory.xml
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\System.Numerics.Vectors.xml
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\CapaDatos.pdb
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.csproj.AssemblyReference.cache
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.frmCategoria.resources
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.frmClientes.resources
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.frmCompras.resources
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.frmProducto.resources
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.frmProveedores.resources
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.frmReporte.resources
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.frmUsuarios.resources
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.frmVentas.resources
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.Inicio.resources
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.Login.resources
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.Properties.Resources.resources
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.csproj.GenerateResource.cache
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.csproj.CoreCompileInputs.cache
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPres.61CA7C38.Up2Date
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.exe
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.pdb
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.frmNegocio.resources
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.Modales.mdProducto.resources
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.Modales.mdProveedor.resources
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.frmDetalleCompra.resources
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\BouncyCastle.Cryptography.dll
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\itextsharp.dll
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\itextsharp.xmlworker.dll
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\BouncyCastle.Cryptography.xml
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\bin\Debug\itextsharp.xml
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.Modales.mdCliente.resources
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.frmDetalleVenta.resources
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.frmReporteCompras.resources
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.frmReporteVentas.resources
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.Modales.mdAcercade.resources
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\SistemaVentasAkira.exe.config
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\SistemaVentasAkira.exe.manifest
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\SistemaVentasAkira.application
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\SistemaVentasAkira.exe
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\SistemaVentasAkira.pdb
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\BouncyCastle.Cryptography.dll
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\CapaEntidad.dll
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\CapaNegocio.dll
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\ClosedXML.dll
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\ClosedXML.Parser.dll
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\DocumentFormat.OpenXml.dll
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\DocumentFormat.OpenXml.Framework.dll
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\ExcelNumberFormat.dll
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\FontAwesome.Sharp.dll
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\itextsharp.dll
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\itextsharp.xmlworker.dll
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\Microsoft.Bcl.HashCode.dll
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\RBush.dll
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\SixLabors.Fonts.dll
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\System.Buffers.dll
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\System.Memory.dll
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\System.Numerics.Vectors.dll
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\CapaDatos.dll
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\CapaEntidad.pdb
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\CapaNegocio.pdb
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\BouncyCastle.Cryptography.xml
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\ClosedXML.pdb
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\ClosedXML.xml
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\ClosedXML.Parser.xml
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\DocumentFormat.OpenXml.xml
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\DocumentFormat.OpenXml.Framework.xml
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\ExcelNumberFormat.xml
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\itextsharp.xml
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\Microsoft.Bcl.HashCode.xml
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\RBush.xml
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\SixLabors.Fonts.xml
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\System.Buffers.xml
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\System.Memory.xml
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\System.Numerics.Vectors.xml
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\CapaDatos.pdb
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.csproj.AssemblyReference.cache
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.frmCategoria.resources
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.frmClientes.resources
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.frmCompras.resources
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.frmDetalleCompra.resources
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.frmDetalleVenta.resources
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.frmNegocio.resources
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.frmProducto.resources
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.frmProveedores.resources
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.frmReporte.resources
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.frmReporteCompras.resources
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.frmReporteVentas.resources
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.frmUsuarios.resources
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.frmVentas.resources
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.Inicio.resources
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.Login.resources
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.Modales.mdAcercade.resources
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.Modales.mdCliente.resources
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.Modales.mdProducto.resources
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.Modales.mdProveedor.resources
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.Properties.Resources.resources
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.csproj.GenerateResource.cache
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.csproj.CoreCompileInputs.cache
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\obj\Debug\SistemaVentasAkira.exe.manifest
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\obj\Debug\SistemaVentasAkira.application
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPres.61CA7C38.Up2Date
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\obj\Debug\SistemaVentasAkira.exe
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\obj\Debug\SistemaVentasAkira.pdb
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\original\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\obj\Debug\SistemaVentasAkira.exe
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\original\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\obj\Debug\SistemaVentasAkira.pdb
+D:\Cibertec_part1\3-tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\original\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\obj\Debug\SistemaVentasAkira.exe
+D:\Cibertec_part1\3-tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\original\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\obj\Debug\SistemaVentasAkira.pdb
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\SistemaVentasAkira.exe.config
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\SistemaVentasAkira.exe.manifest
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\SistemaVentasAkira.application
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\SistemaVentasAkira.exe
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\SistemaVentasAkira.pdb
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\CapaEntidad.dll
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\CapaNegocio.dll
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\ClosedXML.dll
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\ClosedXML.Parser.dll
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\DocumentFormat.OpenXml.dll
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\DocumentFormat.OpenXml.Framework.dll
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\ExcelNumberFormat.dll
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\FontAwesome.Sharp.dll
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\itextsharp.dll
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\itextsharp.xmlworker.dll
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\Microsoft.Bcl.HashCode.dll
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\RBush.dll
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\SixLabors.Fonts.dll
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\System.Buffers.dll
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\System.Memory.dll
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\CapaDatos.dll
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\CapaEntidad.pdb
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\CapaNegocio.pdb
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\ClosedXML.pdb
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\ClosedXML.xml
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\ClosedXML.Parser.xml
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\DocumentFormat.OpenXml.xml
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\DocumentFormat.OpenXml.Framework.xml
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\ExcelNumberFormat.xml
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\itextsharp.xml
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\Microsoft.Bcl.HashCode.xml
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\RBush.xml
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\SixLabors.Fonts.xml
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\System.Buffers.xml
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\System.Memory.xml
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\bin\Debug\CapaDatos.pdb
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.frmCategoria.resources
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.frmClientes.resources
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.frmCompras.resources
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.frmDetalleCompra.resources
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.frmDetalleVenta.resources
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.frmNegocio.resources
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.frmProducto.resources
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.frmProveedores.resources
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.frmReporte.resources
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.frmReporteCompras.resources
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.frmReporteVentas.resources
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.frmUsuarios.resources
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.frmVentas.resources
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.Inicio.resources
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.Login.resources
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.Modales.mdAcercade.resources
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.Modales.mdCliente.resources
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.Modales.mdProducto.resources
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.Modales.mdProveedor.resources
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.Properties.Resources.resources
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.csproj.GenerateResource.cache
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPresentacion.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\obj\Debug\SistemaVentasAkira.exe.manifest
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\obj\Debug\SistemaVentasAkira.application
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\obj\Debug\CapaPres.61CA7C38.Up2Date
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\obj\Debug\SistemaVentasAkira.exe
+C:\Users\User\Desktop\proyectos\sistema_ventas\Sistema_Ventas_Akira\CapaPresentacion\CapaPresentacion\obj\Debug\SistemaVentasAkira.pdb

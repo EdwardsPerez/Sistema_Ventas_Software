@@ -1,0 +1,75 @@
+C:\Users\edu_s\Desktop\Proyecto\Proyectov01\CapaPresentacion\CapaDatos\bin\Debug\CapaDatos.dll
+C:\Users\edu_s\Desktop\Proyecto\Proyectov01\CapaPresentacion\CapaDatos\bin\Debug\CapaDatos.pdb
+C:\Users\edu_s\Desktop\Proyecto\Proyectov01\CapaPresentacion\CapaDatos\bin\Debug\CapaEntidad.dll
+C:\Users\edu_s\Desktop\Proyecto\Proyectov01\CapaPresentacion\CapaDatos\bin\Debug\CapaEntidad.pdb
+C:\Users\edu_s\Desktop\Proyecto\Proyectov01\CapaPresentacion\CapaDatos\obj\Debug\CapaDatos.csproj.AssemblyReference.cache
+C:\Users\edu_s\Desktop\Proyecto\Proyectov01\CapaPresentacion\CapaDatos\obj\Debug\CapaDatos.csproj.CoreCompileInputs.cache
+C:\Users\edu_s\Desktop\Proyecto\Proyectov01\CapaPresentacion\CapaDatos\obj\Debug\CapaDatos.csproj.Up2Date
+C:\Users\edu_s\Desktop\Proyecto\Proyectov01\CapaPresentacion\CapaDatos\obj\Debug\CapaDatos.dll
+C:\Users\edu_s\Desktop\Proyecto\Proyectov01\CapaPresentacion\CapaDatos\obj\Debug\CapaDatos.pdb
+C:\Users\edu_s\Desktop\Proyecto\Proyectov01\CapaPresentacion\CapaDatos\bin\Debug\System.Data.SqlClient.dll
+C:\Users\edu_s\Desktop\Proyecto\Proyectov01\CapaPresentacion\CapaDatos\bin\Debug\System.Data.SqlClient.xml
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaDatos\bin\Debug\CapaDatos.dll
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaDatos\bin\Debug\CapaDatos.pdb
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaDatos\bin\Debug\CapaEntidad.dll
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaDatos\bin\Debug\System.Data.SqlClient.dll
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaDatos\bin\Debug\CapaEntidad.pdb
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaDatos\bin\Debug\System.Data.SqlClient.xml
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaDatos\obj\Debug\CapaDatos.csproj.AssemblyReference.cache
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaDatos\obj\Debug\CapaDatos.csproj.CoreCompileInputs.cache
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaDatos\obj\Debug\CapaDatos.csproj.Up2Date
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaDatos\obj\Debug\CapaDatos.dll
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaDatos\obj\Debug\CapaDatos.pdb
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaDatos\bin\Debug\BouncyCastle.Cryptography.dll
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaDatos\bin\Debug\itextsharp.dll
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaDatos\bin\Debug\itextsharp.xmlworker.dll
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaDatos\bin\Debug\BouncyCastle.Cryptography.xml
+D:\cibertec\Proyecto\Proyectov01\CapaPresentacion\CapaDatos\bin\Debug\itextsharp.xml
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaDatos\bin\Debug\CapaDatos.dll
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaDatos\bin\Debug\CapaDatos.pdb
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaDatos\bin\Debug\BouncyCastle.Cryptography.dll
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaDatos\bin\Debug\CapaEntidad.dll
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaDatos\bin\Debug\itextsharp.dll
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaDatos\bin\Debug\itextsharp.xmlworker.dll
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaDatos\bin\Debug\System.Data.SqlClient.dll
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaDatos\bin\Debug\CapaEntidad.pdb
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaDatos\bin\Debug\BouncyCastle.Cryptography.xml
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaDatos\bin\Debug\itextsharp.xml
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaDatos\bin\Debug\System.Data.SqlClient.xml
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaDatos\obj\Debug\CapaDatos.csproj.AssemblyReference.cache
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaDatos\obj\Debug\CapaDatos.csproj.CoreCompileInputs.cache
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaDatos\obj\Debug\CapaDatos.csproj.Up2Date
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaDatos\obj\Debug\CapaDatos.dll
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaDatos\obj\Debug\CapaDatos.pdb
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\original\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaDatos\bin\Debug\CapaDatos.dll
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\original\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaDatos\bin\Debug\CapaDatos.pdb
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\original\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaDatos\bin\Debug\BouncyCastle.Cryptography.dll
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\original\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaDatos\bin\Debug\CapaEntidad.dll
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\original\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaDatos\bin\Debug\itextsharp.dll
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\original\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaDatos\bin\Debug\itextsharp.xmlworker.dll
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\original\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaDatos\bin\Debug\System.Data.SqlClient.dll
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\original\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaDatos\bin\Debug\CapaEntidad.pdb
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\original\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaDatos\bin\Debug\BouncyCastle.Cryptography.xml
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\original\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaDatos\bin\Debug\itextsharp.xml
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\original\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaDatos\bin\Debug\System.Data.SqlClient.xml
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\original\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaDatos\obj\Debug\CapaDatos.csproj.AssemblyReference.cache
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\original\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaDatos\obj\Debug\CapaDatos.csproj.CoreCompileInputs.cache
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\original\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaDatos\obj\Debug\CapaDatos.csproj.Up2Date
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\original\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaDatos\obj\Debug\CapaDatos.dll
+D:\cibertec\tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\original\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaDatos\obj\Debug\CapaDatos.pdb
+D:\Cibertec_part1\3-tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\original\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaDatos\bin\Debug\CapaDatos.dll
+D:\Cibertec_part1\3-tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\original\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaDatos\bin\Debug\CapaDatos.pdb
+D:\Cibertec_part1\3-tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\original\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaDatos\bin\Debug\BouncyCastle.Cryptography.dll
+D:\Cibertec_part1\3-tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\original\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaDatos\bin\Debug\CapaEntidad.dll
+D:\Cibertec_part1\3-tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\original\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaDatos\bin\Debug\itextsharp.dll
+D:\Cibertec_part1\3-tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\original\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaDatos\bin\Debug\itextsharp.xmlworker.dll
+D:\Cibertec_part1\3-tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\original\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaDatos\bin\Debug\System.Data.SqlClient.dll
+D:\Cibertec_part1\3-tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\original\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaDatos\bin\Debug\CapaEntidad.pdb
+D:\Cibertec_part1\3-tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\original\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaDatos\bin\Debug\BouncyCastle.Cryptography.xml
+D:\Cibertec_part1\3-tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\original\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaDatos\bin\Debug\itextsharp.xml
+D:\Cibertec_part1\3-tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\original\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaDatos\bin\Debug\System.Data.SqlClient.xml
+D:\Cibertec_part1\3-tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\original\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaDatos\obj\Debug\CapaDatos.csproj.AssemblyReference.cache
+D:\Cibertec_part1\3-tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\original\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaDatos\obj\Debug\CapaDatos.csproj.CoreCompileInputs.cache
+D:\Cibertec_part1\3-tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\original\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaDatos\obj\Debug\CapaDatos.csproj.Up2Date
+D:\Cibertec_part1\3-tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\original\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaDatos\obj\Debug\CapaDatos.dll
+D:\Cibertec_part1\3-tercer ciclo\EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE\proyecto\original\Sistema_Ventas_Akira\Sistema_Ventas_Akira\CapaPresentacion\CapaDatos\obj\Debug\CapaDatos.pdb

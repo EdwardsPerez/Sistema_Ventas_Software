@@ -1,0 +1,117 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\proyectos\\sistema_ventas\\Sistema_Ventas_Akira\\CapaPresentacion\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D31D7F6D-C1F1-46C3-8D9A-A1B894BD85BE}|CapaPresentacion\\CapaPresentacion.csproj|c:\\users\\user\\desktop\\proyectos\\sistema_ventas\\sistema_ventas_akira\\capapresentacion\\capapresentacion\\modales\\mdacercade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D31D7F6D-C1F1-46C3-8D9A-A1B894BD85BE}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\modales\\mdacercade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08962803-23A0-4956-B5F9-F5631A3D8D81}|CapaNegocio\\CapaNegocio.csproj|c:\\users\\user\\desktop\\proyectos\\sistema_ventas\\sistema_ventas_akira\\capapresentacion\\capanegocio\\cn_reporte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08962803-23A0-4956-B5F9-F5631A3D8D81}|CapaNegocio\\CapaNegocio.csproj|solutionrelative:capanegocio\\cn_reporte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A4AA522-43A2-4A21-B1F0-BC4490D88B9E}|CapaEntidad\\CapaEntidad.csproj|c:\\users\\user\\desktop\\proyectos\\sistema_ventas\\sistema_ventas_akira\\capapresentacion\\capaentidad\\permiso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A4AA522-43A2-4A21-B1F0-BC4490D88B9E}|CapaEntidad\\CapaEntidad.csproj|solutionrelative:capaentidad\\permiso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31C0C0BB-3138-4910-B49C-241068ED3492}|CapaDatos\\CapaDatos.csproj|c:\\users\\user\\desktop\\proyectos\\sistema_ventas\\sistema_ventas_akira\\capapresentacion\\capadatos\\cd_reporte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31C0C0BB-3138-4910-B49C-241068ED3492}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\cd_reporte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "mdAcercade.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\proyectos\\sistema_ventas\\Sistema_Ventas_Akira\\CapaPresentacion\\CapaPresentacion\\Modales\\mdAcercade.cs",
+              "RelativeDocumentMoniker": "CapaPresentacion\\Modales\\mdAcercade.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\proyectos\\sistema_ventas\\Sistema_Ventas_Akira\\CapaPresentacion\\CapaPresentacion\\Modales\\mdAcercade.cs [Dise\u00F1o]",
+              "RelativeToolTip": "CapaPresentacion\\Modales\\mdAcercade.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T15:14:19.135Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CN_Reporte.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\proyectos\\sistema_ventas\\Sistema_Ventas_Akira\\CapaPresentacion\\CapaNegocio\\CN_Reporte.cs",
+              "RelativeDocumentMoniker": "CapaNegocio\\CN_Reporte.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\proyectos\\sistema_ventas\\Sistema_Ventas_Akira\\CapaPresentacion\\CapaNegocio\\CN_Reporte.cs",
+              "RelativeToolTip": "CapaNegocio\\CN_Reporte.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T15:14:12.067Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Permiso.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\proyectos\\sistema_ventas\\Sistema_Ventas_Akira\\CapaPresentacion\\CapaEntidad\\Permiso.cs",
+              "RelativeDocumentMoniker": "CapaEntidad\\Permiso.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\proyectos\\sistema_ventas\\Sistema_Ventas_Akira\\CapaPresentacion\\CapaEntidad\\Permiso.cs",
+              "RelativeToolTip": "CapaEntidad\\Permiso.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T15:14:03.451Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CD_Reporte.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\proyectos\\sistema_ventas\\Sistema_Ventas_Akira\\CapaPresentacion\\CapaDatos\\CD_Reporte.cs",
+              "RelativeDocumentMoniker": "CapaDatos\\CD_Reporte.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\proyectos\\sistema_ventas\\Sistema_Ventas_Akira\\CapaPresentacion\\CapaDatos\\CD_Reporte.cs",
+              "RelativeToolTip": "CapaDatos\\CD_Reporte.cs",
+              "ViewState": "AgIAAHcAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T15:13:48.771Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 157,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
